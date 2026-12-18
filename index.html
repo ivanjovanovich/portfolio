@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iván Jovanovich | Desarrollo Web, Ecommerce e IA</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kodchasan:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <a href="#inicio" class="navbar-logo" aria-label="Inicio">
+            <img src="images/logoPortafolioBlanco.png" alt="Logo Iván Jovanovich">
+        </a>
+        <ul class="navbar-links">
+            <li><a class="nav-link" href="#sobremi">Sobre mí</a></li>
+            <li><a class="nav-link" href="#experiencia">Experiencia</a></li>
+            <li><a class="nav-link" href="#conocimientos">Conocimientos</a></li>
+            <li><a class="nav-link" href="#proyectos">Proyectos</a></li>
+            <li><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección principal -->
+    <section class="section hero" id="inicio">
+        <div class="lamp" aria-hidden="true">
+            <div class="lava">
+                <div class="blob"></div>
+                <div class="blob"></div>
+                <div class="blob"></div>
+                <div class="blob"></div>
+                <div class="blob"></div>
+                <div class="blob"></div>
+                <div class="blob"></div>
+                <div class="blob top"></div>
+                <div class="blob bottom"></div>
+            </div>
+        </div>
+
+        <div class="containerInicio">
+            <span class="hero-badge">Disponible para nuevas oportunidades</span>
+            <h1>Iván Jovanovich</h1>
+            <p class="hero-subtitle">Técnico Informático · Desarrollo Web, Ecommerce y Automatización con IA</p>
+            <div class="hero-actions">
+                <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+                <!-- Cambia href por la ruta real de tu PDF si lo subes a la carpeta -->
+                <a href="CV_Ivan_Jovanovich.pdf" target="_blank" class="btn btn-secondary">Descargar CV</a>
+            </div>
+        </div>
+
+        <svg class="goo-filter" xmlns="http://www.w3.org/2000/svg" version="1.1" aria-hidden="true">
+            <defs>
+                <filter id="goo">
+                    <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />
+                    <feColorMatrix in="blur" mode="matrix"
+                        values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="goo" />
+                    <feBlend in="SourceGraphic" in2="goo" />
+                </filter>
+            </defs>
+        </svg>
+    </section>
+
+    <!-- Sección Sobre mí -->
+    <section class="section" id="sobremi">
+        <div class="container">
+            <h2 class="section-title">Sobre mí</h2>
+            <p class="section-subtitle">Mi perfil profesional y en qué puedo aportar valor</p>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        Soy profesional junior con formación en <strong>DAW</strong> y <strong>SMX</strong>. Tengo
+                        experiencia práctica en <strong>desarrollo y gestión web</strong>, <strong>ecommerce</strong>,
+                        <strong>automatización de procesos con Python e IA</strong>, gestión de redes sociales y
+                        soporte informático.
+                    </p>
+                    <p>
+                        Me adapto rápido a nuevas tecnologías y disfruto resolviendo problemas reales, especialmente
+                        combinando desarrollo web, tiendas online y automatización para ahorrar tiempo y mejorar
+                        resultados.
+                    </p>
+
+                    <div class="languages-row">
+                        <span class="lang-chip"><strong>Castellano:</strong> Nativo</span>
+                        <span class="lang-chip"><strong>Catalán:</strong> Nativo</span>
+                        <span class="lang-chip"><strong>Inglés:</strong> Técnico</span>
+                    </div>
+                </div>
+
+                <div class="profile-card">
+                    <div class="card-photo"></div>
+                    <h3 class="profile-name">Iván Jovanovich</h3>
+                    <p class="profile-role">Web Developer &amp; Ecommerce</p>
+                    <div class="profile-socials">
+                        <!-- Sustituye enlace1/2/3 por tus enlaces reales -->
+                        <a href="https://enlace1.com" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                            <img src="images/LinkedIn.png" alt="LinkedIn">
+                        </a>
+                        <a href="https://enlace2.com" target="_blank" rel="noopener noreferrer" title="GitHub">
+                            <img src="images/GitHub.png" alt="GitHub">
+                        </a>
+                        <a href="CV_Ivan_Jovanovich.pdf" target="_blank" rel="noopener noreferrer" title="Currículum">
+                            <img src="images/cv.png" alt="CV">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Experiencia y Formación -->
+    <section class="section" id="experiencia">
+        <div class="container">
+            <h2 class="section-title">Experiencia y Formación</h2>
+            <p class="section-subtitle">Recorrido práctico y estudios técnicos</p>
+
+            <div class="timeline-wrapper">
+                <div class="timeline-column">
+                    <h3 class="column-heading">Experiencia</h3>
+                    <div class="timeline">
+                        <article class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <h4>Gestión de Redes Sociales</h4>
+                            <p class="timeline-meta">Sitges Royal Rooms &amp; Els Jardis de Beyrouth</p>
+                            <ul>
+                                <li>Gestión de cuentas de Instagram del hotel y restaurante.</li>
+                                <li>Creación de contenido fotográfico y audiovisual (posts, stories y reels).</li>
+                                <li>Atención de mensajes privados, comentarios y comunicación con clientes.</li>
+                            </ul>
+                        </article>
+
+                        <article class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <h4>Prácticas de Desarrollo Web y Ecommerce</h4>
+                            <p class="timeline-meta">Promoshark</p>
+                            <ul>
+                                <li>Gestión, mantenimiento y resolución de incidencias en tienda PrestaShop.</li>
+                                <li>Scripts en Python para automatizar el catálogo, imágenes y variaciones.</li>
+                                <li>Automatización mediante IA de descripciones de productos.</li>
+                            </ul>
+                        </article>
+
+                        <article class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <h4>Prácticas de Técnico Informático</h4>
+                            <p class="timeline-meta">Bit Computer</p>
+                            <ul>
+                                <li>Montaje, mantenimiento, diagnóstico y reparación de equipos.</li>
+                                <li>Instalación de sistemas operativos, periféricos y configuración básica de redes.</li>
+                                <li>Atención y asesoramiento técnico a clientes.</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="timeline-column">
+                    <h3 class="column-heading">Formación</h3>
+                    <div class="timeline">
+                        <article class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <h4>DAW - Técnico Superior en Desarrollo de Aplicaciones Web</h4>
+                            <p class="timeline-meta">Centre d'Estudis Politècnics Barcelona</p>
+                        </article>
+
+                        <article class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <h4>SMX - Técnico en Sistemas Microinformáticos y Redes</h4>
+                            <p class="timeline-meta">IES Joaquim Mir</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Conocimientos (Bento Grid) -->
+    <section class="section" id="conocimientos">
+        <div class="container">
+            <h2 class="section-title">Conocimientos</h2>
+            <p class="section-subtitle">Tecnologías, herramientas y áreas en las que trabajo</p>
+
+            <div class="skills-bento">
+                <div class="skill-card span-2">
+                    <h3>Desarrollo Web y Programación</h3>
+                    <div class="pills">
+                        <span class="pill">HTML</span>
+                        <span class="pill">CSS</span>
+                        <span class="pill">JavaScript</span>
+                        <span class="pill">Vue</span>
+                        <span class="pill">PHP</span>
+                        <span class="pill">Laravel</span>
+                        <span class="pill">Java</span>
+                        <span class="pill">Python</span>
+                        <span class="pill">SQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Bases de datos</h3>
+                    <div class="pills">
+                        <span class="pill">MySQL</span>
+                        <span class="pill">Gestión y procesamiento de datos</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Ecommerce</h3>
+                    <div class="pills">
+                        <span class="pill">PrestaShop</span>
+                        <span class="pill">WordPress</span>
+                        <span class="pill">Gestión de catálogos</span>
+                    </div>
+                </div>
+
+                <div class="skill-card span-2">
+                    <h3>IA y Automatización</h3>
+                    <div class="pills">
+                        <span class="pill">Integración de IA</span>
+                        <span class="pill">Automatización con Python</span>
+                        <span class="pill">Excel</span>
+                        <span class="pill">JSON</span>
+                        <span class="pill">XML</span>
+                    </div>
+                </div>
+
+                <div class="skill-card span-2">
+                    <h3>Herramientas</h3>
+                    <div class="pills">
+                        <span class="pill">GitHub</span>
+                        <span class="pill">Visual Studio Code</span>
+                        <span class="pill">Figma</span>
+                        <span class="pill">Canva</span>
+                        <span class="pill">VirtualBox</span>
+                        <span class="pill">Microsoft Office</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Contenido</h3>
+                    <div class="pills">
+                        <span class="pill">Edición de fotografía</span>
+                        <span class="pill">Edición de vídeo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Proyectos -->
+    <section class="section" id="proyectos">
+        <div class="container">
+            <h2 class="section-title">Proyectos</h2>
+            <p class="section-subtitle">Selección de proyectos académicos y experiencia aplicada</p>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-media project-placeholder">
+                        <span>Python · IA · PrestaShop</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Automatización de catálogo Ecommerce</h3>
+                        <p>Flujo de automatización en Promoshark para actualizar productos, imágenes y variaciones, y generar descripciones con IA.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>IA</span>
+                            <span>PrestaShop</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="images/autoa.png" alt="Autoavaluació">
+                    </div>
+                    <div class="project-body">
+                        <h3>Autoavaluació</h3>
+                        <p>Aplicación web para gestionar usuarios (administrador, profesor y alumno) y mostrar datos desde base de datos.</p>
+                        <div class="project-tags">
+                            <span>Laravel</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="images/jocrol.png" alt="Joc de rol">
+                    </div>
+                    <div class="project-body">
+                        <h3>Joc de rol</h3>
+                        <p>Juego de rol estilo Dungeons &amp; Dragons centrado en aventura, combate y estrategia.</p>
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>POO</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="images/serpiente.png" alt="Snake">
+                    </div>
+                    <div class="project-body">
+                        <h3>Snake</h3>
+                        <p>Clásico juego de la serpiente con crecimiento progresivo y dificultad incremental.</p>
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>Lógica</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media project-placeholder">
+                        <span>Java · Minijuegos</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Minijuegos</h3>
+                        <p>Colección de minijuegos en Java: safari, juego de la oca, carrera de elefantes y atrapar la electricidad.</p>
+                        <div class="project-tags">
+                            <span>Java</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <!--
+    <section class="section" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <p class="section-subtitle">¿Hablamos sobre un proyecto o una oportunidad?</p>
+
+            <div class="contact-card">
+                <div class="contact-info">
+                    <p><strong>Email:</strong> <span id="emailText">ivan.jovanovich.trakal@gmail.com</span></p>
+                    <p><strong>Teléfono:</strong> 676 52 91 19</p>
+                    <button type="button" id="copyEmailBtn" class="btn btn-secondary">Copiar email</button>
+                </div>
+
+                <form class="contact-form" action="mailto:ivan.jovanovich.trakal@gmail.com" method="post" enctype="text/plain">
+                    <input type="email" name="email" placeholder="Tu email" required>
+                    <textarea name="mensaje" placeholder="Escribe tu mensaje..." rows="4" required></textarea>
+                    <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+-->
+    <footer class="footer">
+        <p>© 2026 Iván Jovanovich</p>
+    </footer>
+
+    <script>
+        // Scroll suave
+        document.querySelectorAll('.navbar a[href^="#"], .hero-actions a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Botón copiar email
+        const copyBtn = document.getElementById('copyEmailBtn');
+        copyBtn.addEventListener('click', () => {
+            const email = document.getElementById('emailText').textContent;
+            navigator.clipboard.writeText(email).then(() => {
+                copyBtn.textContent = '¡Email copiado!';
+                setTimeout(() => { copyBtn.textContent = 'Copiar email'; }, 2500);
+            });
+        });
+    </script>
+</body>
+
+</html>
